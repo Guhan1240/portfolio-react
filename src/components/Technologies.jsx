@@ -57,6 +57,14 @@ const Technologies = () => {
         >
           <IoLogoCss3 className="text-7xl text-blue-700" />
         </motion.div>
+           <motion.div
+          variants={iconVariants(5)}  
+          initial="initial"
+          animate="animate"
+          className="rounded-2xl border-4 border-neutral-800 p-4"
+        >
+          <SiMongodb className="text-7xl text-green-500" />
+        </motion.div>
 
         <motion.div
           variants={iconVariants(2)}
